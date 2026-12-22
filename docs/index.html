@@ -24,7 +24,7 @@
 var r=matchMedia('(prefers-reduced-motion: reduce)').matches,on=m==='on'||(!r&&m!=='off');h.className='js '+(on?'motion':'still');if(!on)return;
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 var s=0,l=0,c=h.classList,plain=function(){if(!c.contains('go')){c.remove('motion','lenis');c.add('still')}};
-addEventListener('error',function(e){if(/assets\/(js|vendor)/.test(e.filename||''))plain()});
+addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT'&&!/lenis/.test(t.src)||/assets\/(js|vendor)/.test(e.filename||''))plain()},true);
 requestAnimationFrame(function w(n){if(c.contains('go'))return;s+=l?Math.min(n-l,200):0;l=n;s>12000?plain():requestAnimationFrame(w)})})(document.documentElement)</script>
 <link rel="stylesheet" href="assets/css/site.css?v=c59fe8c6">
 </head>
