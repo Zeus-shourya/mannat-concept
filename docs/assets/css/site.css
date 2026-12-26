@@ -107,6 +107,14 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-hig
 .post{position:absolute;bottom:calc(var(--ground) - 1svh);width:1.7vw;height:18svh;background:linear-gradient(90deg,#6C7A86,#C9D3DA 40%,#5B6872)}.post:nth-of-type(1){left:14%}.post:nth-of-type(2){right:14%}
 .outro{width:70vw}.outro p{position:absolute;top:19svh;left:2vw;font-size:min(8.4vw,15svh);width:7em;line-height:.98}
 .t-2005{color:var(--cream)}.t-2005 .txt-in{color:var(--cream)}.txt.t-2005 p:not(.year){color:var(--cream)}.t-2005 h2{text-shadow:.03em .03em 0 #4A0A1C}
+/* on wide screens the signs stand low enough to meet the trees and the field, so they must read over anything:
+   in front of the trees, headings on two lines with a rim, small text on its own board (the milestone's colours) */
+@media (min-width:901px),(min-aspect-ratio:1001/1000){
+.txt{z-index:2;width:clamp(390px,47vw,940px)}
+.txt h2{font-size:min(max(4.4vw,35px),7.7svh);text-shadow:0.060em 0 0 #FFF8E6,0.055em 0.023em 0 #FFF8E6,0.043em 0.043em 0 #FFF8E6,0.023em 0.055em 0 #FFF8E6,0 0.060em 0 #FFF8E6,-0.023em 0.055em 0 #FFF8E6,-0.043em 0.043em 0 #FFF8E6,-0.055em 0.023em 0 #FFF8E6,-0.060em 0 0 #FFF8E6,-0.055em -0.023em 0 #FFF8E6,-0.043em -0.043em 0 #FFF8E6,-0.023em -0.055em 0 #FFF8E6,0 -0.060em 0 #FFF8E6,0.023em -0.055em 0 #FFF8E6,0.043em -0.043em 0 #FFF8E6,0.055em -0.023em 0 #FFF8E6}.t-2005 h2{text-shadow:0.055em 0 0 #4A0A1C,0.051em 0.021em 0 #4A0A1C,0.039em 0.039em 0 #4A0A1C,0.021em 0.051em 0 #4A0A1C,0 0.055em 0 #4A0A1C,-0.021em 0.051em 0 #4A0A1C,-0.039em 0.039em 0 #4A0A1C,-0.051em 0.021em 0 #4A0A1C,-0.055em 0 0 #4A0A1C,-0.051em -0.021em 0 #4A0A1C,-0.039em -0.039em 0 #4A0A1C,-0.021em -0.051em 0 #4A0A1C,0 -0.055em 0 #4A0A1C,0.021em -0.051em 0 #4A0A1C,0.039em -0.039em 0 #4A0A1C,0.051em -0.021em 0 #4A0A1C}
+.txt p:not(.year),.txt.t-2005 p:not(.year){width:fit-content;max-width:27em;padding:.62em .85em .46em;background:#FFFBEF;color:#3B0A14;border:3px solid var(--ink);border-radius:9px;box-shadow:0 4px 0 #0003}
+.lab b,.lab i{text-shadow:0.055em 0 0 #FFF8E6,0.051em 0.021em 0 #FFF8E6,0.039em 0.039em 0 #FFF8E6,0.021em 0.051em 0 #FFF8E6,0 0.055em 0 #FFF8E6,-0.021em 0.051em 0 #FFF8E6,-0.039em 0.039em 0 #FFF8E6,-0.051em 0.021em 0 #FFF8E6,-0.055em 0 0 #FFF8E6,-0.051em -0.021em 0 #FFF8E6,-0.039em -0.039em 0 #FFF8E6,-0.021em -0.051em 0 #FFF8E6,0 -0.055em 0 #FFF8E6,0.021em -0.051em 0 #FFF8E6,0.039em -0.039em 0 #FFF8E6,0.051em -0.021em 0 #FFF8E6}.lab span{text-shadow:0.110em 0 0 #FFF8E6,0.078em 0.078em 0 #FFF8E6,0 0.110em 0 #FFF8E6,-0.078em 0.078em 0 #FFF8E6,-0.110em 0 0 #FFF8E6,-0.078em -0.078em 0 #FFF8E6,0 -0.110em 0 #FFF8E6,0.078em -0.078em 0 #FFF8E6}
+}
 /* the family car */
 .car{position:absolute;left:3.4vw;bottom:calc(.8svh + var(--lift));width:min(46vw,69svh);aspect-ratio:1400/760;transform-origin:0 100%;pointer-events:none}
 .car-sus{position:absolute;inset:0;transform-origin:50% 86%}.car-body,.car-live{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -371,6 +379,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-hig
 @media (max-height:520px) and (min-aspect-ratio:1/1){
 .board{display:none}.mini{display:flex}.mark{width:48px}.hud-stone{display:none}.hud{right:10px;bottom:8px;display:flex;align-items:center}.hud-a{font-size:14px;padding:8px 10px 6px}
 .txt p:not(.year),.hero-side p,.thali-lead,.tw-b{font-size:14.5px;line-height:1.34}
+.txt-in{top:56px}.year{font-size:min(13.4vw,19svh);margin-bottom:.6svh}.txt p:not(.year),.txt.t-2005 p:not(.year){margin-top:7px;padding:.5em .75em .36em;border-width:2.5px}
 .hero-side{width:288px}.cta{flex-wrap:nowrap;gap:8px;margin-top:10px}.btn{font-size:15px;min-height:42px;padding:8px 12px 6px;white-space:nowrap}
 .kg{top:19svh}.lamps{grid-template-columns:24vw 24vw;right:var(--pad);bottom:calc(6svh + var(--lift));gap:7px 0}.lamps li,.lamps li:nth-child(n){width:auto;margin:0;font-size:14px;line-height:1.15;padding:7px 10px 4px}
 .find-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-right:var(--pad)}
